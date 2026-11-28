@@ -28,7 +28,7 @@ Use the package manager to add, remove, or update dependencies so package names 
 
 ### Changing Existing Code
 
-Do not regress correctness, performance, or consistency. Replace old behavior outright instead of keeping compatibility shims.
+Do not regress correctness, performance, or consistency.
 Avoid comments unless they explain a non-obvious rationale or invariant.
 
 ### Verifying
