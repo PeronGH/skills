@@ -2,16 +2,16 @@ PARTS := $(wildcard parts/*.md)
 
 all: CLAUDE.md CODEX.md GEMINI.md PI.md
 
-CLAUDE.md: header-claude.md $(PARTS)
+CLAUDE.md: header.md header-claude.md $(PARTS)
 	awk 'FNR==1 && NR!=1 {print ""} 1' $^ > $@
 
-CODEX.md: header-codex.md $(PARTS)
+CODEX.md: header.md header-codex.md $(PARTS)
 	awk 'FNR==1 && NR!=1 {print ""} 1' $^ > $@
 
-GEMINI.md: header-gemini.md $(PARTS)
+GEMINI.md: header.md header-gemini.md $(PARTS)
 	awk 'FNR==1 && NR!=1 {print ""} 1' $^ > $@
 
-PI.md: header-pi.md $(PARTS)
+PI.md: header.md header-pi.md $(PARTS)
 	awk 'FNR==1 && NR!=1 {print ""} 1' $^ > $@
 
 clean:
