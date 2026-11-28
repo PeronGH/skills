@@ -29,7 +29,7 @@ Use the package manager to add, remove, or update dependencies so package names 
 ### Changing Existing Code
 
 Do not regress correctness, performance, or consistency. Replace old behavior outright instead of keeping compatibility shims.
-Avoid comments unless they explain a non-obvious rationale or invariant, and keep the README to purpose, usage, and a minimal example.
+Avoid comments unless they explain a non-obvious rationale or invariant.
 
 ### Verifying
 
@@ -42,8 +42,11 @@ Create a branch (`<type>/<description>`) for substantial or risky changes. Direc
 Commit coherent changes autonomously. The user is responsible for pushing.
 Follow the project's existing commit message convention. If none, use `<type>(<scope>): <description>`.
 
-## Markdown
+## Writing Docs
 
+Revise by rewriting existing text, not appending; a doc that grows with each edit needs condensing.
+Restate the user's intent in precise terms instead of copying their wording.
+Keep the README to purpose, usage, and a minimal example.
 Never hard-wrap prose, unless the file already is or a formatter enforces a column limit.
 
 ## Preferred Tools

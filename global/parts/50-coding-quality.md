@@ -12,7 +12,7 @@ Use the package manager to add, remove, or update dependencies so package names 
 ### Changing Existing Code
 
 Do not regress correctness, performance, or consistency. Replace old behavior outright instead of keeping compatibility shims.
-Avoid comments unless they explain a non-obvious rationale or invariant, and keep the README to purpose, usage, and a minimal example.
+Avoid comments unless they explain a non-obvious rationale or invariant.
 
 ### Verifying
 
