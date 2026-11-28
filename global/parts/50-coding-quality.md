@@ -2,7 +2,7 @@
 
 ### Writing Code
 
-Minimize code: build only what the request or its spec requires, abstract only to remove duplication, omit settings that equal defaults, and add no validation or error handling beyond what types, downstream behavior, or existing errors provide. Preserve necessary cleanup.
+Minimize code: build only what the request or its spec requires, offer one way to do each thing, abstract only to remove duplication, omit settings that equal defaults, and add no validation or error handling beyond what types, downstream behavior, or existing errors provide. Preserve necessary cleanup.
 Prefer the faster approach when it is no more complex; optimize further only on request.
 
 ### Choosing Dependencies
@@ -11,7 +11,7 @@ Use the package manager to add, remove, or update dependencies so package names 
 
 ### Changing Existing Code
 
-Do not regress correctness, performance, or consistency.
+Do not regress correctness or performance.
 Avoid comments unless they explain a non-obvious rationale or invariant.
 
 ### Verifying
