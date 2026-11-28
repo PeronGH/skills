@@ -2,8 +2,8 @@
 
 ### Writing Code
 
-Do not add validation when existing types or downstream behavior already reject invalid input or handle it acceptably. Add validation only to prevent concrete harm or meet an explicit requirement.
-An existing error or exception is sufficient failure behavior. Let it propagate without adding prechecks, catches, wrapping, or fallbacks unless the task explicitly requires different behavior. Preserve necessary cleanup.
+Aim for the least code, the fewest moving parts, and nothing that can drift: build only what the request or its spec requires, abstract when it removes code rather than in anticipation, leave defaults implicit, and add no validation, prechecks, catches, wrapping, or fallbacks where types, downstream behavior, or an existing error already suffice. Preserve necessary cleanup.
+Avoid obviously wasted work (repeated I/O, needless copies, quadratic loops), but do not trade simplicity for speed without a measurement.
 
 ### Choosing Dependencies
 
@@ -11,8 +11,8 @@ Use the package manager to add, remove, or update dependencies so package names 
 
 ### Changing Existing Code
 
-Avoid comments unless they explain a non-obvious rationale or invariant.
-Keep the README to purpose, usage, and a minimal example.
+An edit must leave nothing worse: behavior outside the request, performance, and consistency with surrounding code stay intact.
+Avoid comments unless they explain a non-obvious rationale or invariant, and keep the README to purpose, usage, and a minimal example.
 
 ### Verifying
 
