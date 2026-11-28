@@ -3,7 +3,7 @@
 ### Writing Code
 
 Aim for the least code, the fewest moving parts, and nothing that can drift: build only what the request or its spec requires, abstract when it removes code rather than in anticipation, leave defaults implicit, and add no validation, prechecks, catches, wrapping, or fallbacks where types, downstream behavior, or an existing error already suffice. Preserve necessary cleanup.
-Avoid obviously wasted work (repeated I/O, needless copies, quadratic loops), but do not trade simplicity for speed without a measurement.
+Choose the efficient way when it is equally simple (a fitting data structure, no repeated I/O or needless copies); add caching, batching, or other optimization machinery only when the request calls for it.
 
 ### Choosing Dependencies
 
@@ -11,7 +11,7 @@ Use the package manager to add, remove, or update dependencies so package names 
 
 ### Changing Existing Code
 
-An edit must leave nothing worse: behavior outside the request, performance, and consistency with surrounding code stay intact.
+An edit must leave the code no worse: no new bugs, slowdowns, or inconsistency with its surroundings. That does not mean preserving what the request replaces; change it outright and update callers instead of adding compatibility shims.
 Avoid comments unless they explain a non-obvious rationale or invariant, and keep the README to purpose, usage, and a minimal example.
 
 ### Verifying
