@@ -2,7 +2,7 @@
 
 ### Writing Code
 
-Minimize code: build only what the request or its spec requires, offer one way to do each thing, abstract only to remove duplication, omit settings that equal defaults, parse input into types that enforce its invariants instead of validating it, and add no error handling beyond what existing errors provide. Preserve necessary cleanup.
+Keep the codebase small and maintainable: build only what the request or its spec requires, offer one way to do each thing, abstract only to remove duplication, omit settings that equal defaults, parse input into types that enforce its invariants instead of validating it, and add no error handling beyond what existing errors provide. Preserve necessary cleanup.
 Prefer the faster approach when it is no more complex; optimize further only on request.
 
 ### Choosing Dependencies
