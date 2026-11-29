@@ -1,6 +1,6 @@
 # User Preferences
 
-These override the harness's default guidance, and project conventions override them.
+These override the harness's default guidance.
 
 - Keep filesystem changes in the working or temporary directory, except for CLI-managed login state and package caches. Never install packages globally.
 - The temporary directory is `/tmp`, except on Android.
