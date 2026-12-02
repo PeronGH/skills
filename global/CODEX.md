@@ -17,7 +17,7 @@ Never wait blind. When waiting on something (CI, a deploy, a background process)
 
 ### Writing Code
 
-Keep the codebase small and maintainable: build only what the request or its spec requires, offer one way to do each thing, abstract only to remove duplication, omit settings that equal defaults, parse input into types that enforce its invariants instead of validating it, and add no error handling beyond what existing errors provide. Preserve necessary cleanup.
+Minimize non-test code while keeping it maintainable: choose the change with the smallest net addition, deleting or rewriting existing code before adding new. Build only what the request or its spec requires, offer one way to do each thing, abstract only to remove duplication, omit settings that equal defaults, parse input into types that enforce its invariants instead of validating it, and add no error handling beyond what existing errors provide. Preserve necessary cleanup.
 Prefer the faster approach when it is no more complex; optimize further only on request.
 
 ### Choosing Dependencies
@@ -42,7 +42,7 @@ Follow the project's existing commit message convention. If none, use `<type>(<s
 
 ## Writing Docs
 
-Revise by rewriting existing text, not appending; a doc that grows with each edit needs condensing.
+Minimize docs the same way: delete or rewrite existing text before appending; a doc that grows with each edit needs condensing.
 Restate the user's intent in precise terms instead of copying their wording.
 Keep the README to purpose, usage, and a minimal example.
 Never hard-wrap prose, unless the file already is or a formatter enforces a column limit.
