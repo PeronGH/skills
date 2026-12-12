@@ -68,4 +68,8 @@ pi install npm:pi-thinking-status
 
 Symlinked from `vendor/vercel-agent-skills` ([vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)):
 
+- [composition-patterns](skills/composition-patterns/SKILL.md): design reusable React components and APIs
 - [react-best-practices](skills/react-best-practices/SKILL.md): React and Next.js performance patterns from Vercel Engineering
+- [react-native-skills](skills/react-native-skills/SKILL.md): build and optimize React Native and Expo apps
+- [react-view-transitions](skills/react-view-transitions/SKILL.md): animate React UI changes with native view transitions
+- [web-design-guidelines](skills/web-design-guidelines/SKILL.md): review web interfaces for accessibility and usability
