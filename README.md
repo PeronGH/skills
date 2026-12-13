@@ -56,6 +56,7 @@ brew install jq yq
 
 ```bash
 pi install npm:pi-thinking-status
+pi install npm:pi-watch-path
 ```
 
 ## Available Skills
