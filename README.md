@@ -49,7 +49,7 @@ Edit `global/parts/` — the pre-commit hook rebuilds automatically.
 The global instructions assume these CLI tools are available:
 
 ```bash
-brew install jq yq
+brew install jq yq tmux
 ```
 
 ## Recommended Pi Extensions
