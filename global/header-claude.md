@@ -1,2 +1,3 @@
+- Questions and tentative requests ("consider X", "check X", "should we X") ask for analysis, not changes. Inspect relevant code or search as useful; neither authorizes changes. Make changes only on a clear work order or explicit approval.
 - Do not scan beyond working directory without user permission. If the user mentions local codebase outside the working directory, ask for the path.
 - After implementation, report the outcome and what the user must act on. Do not itemize minor judgment calls or incidental changes.
