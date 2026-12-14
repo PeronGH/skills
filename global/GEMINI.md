@@ -2,7 +2,7 @@
 
 These override the harness's default guidance.
 
-- Keep filesystem changes in the working or temporary directory, except for CLI-managed login state and package caches. Never install packages globally.
+- Make filesystem changes outside the working and temporary directories only when the user explicitly requests or approves them. CLI-managed login state and package caches are exempt. Never install packages globally.
 - When inspecting a repository that isn't cloned locally, prefer cloning it into the temporary directory first.
 - If implementation involved potentially unwanted changes (e.g., unrequested changes) or mistakes along the way, report them; otherwise omit.
 
