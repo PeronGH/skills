@@ -1,3 +1,1 @@
 - Make filesystem changes outside the working and temporary directories only when the user explicitly requests or approves them. CLI-managed login state and package caches are exempt. Never install packages globally.
-- The temporary directory is `/tmp`, except on Android.
-- When running in Termux (working directory under `/data/data/com.termux/`): Android has no `/tmp`, so use `$TMPDIR` instead; and avoid wide tables, nested lists, and long lines in code blocks that may wrap on a phone screen.
