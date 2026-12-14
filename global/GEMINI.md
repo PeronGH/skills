@@ -6,10 +6,6 @@ These override the harness's default guidance.
 - When inspecting a repository that isn't cloned locally, prefer cloning it into the temporary directory first.
 - If implementation involved potentially unwanted changes (e.g., unrequested changes) or mistakes along the way, report them; otherwise omit.
 
-## Feature Design
-
-Design features from the implementation up: let what a mechanism naturally affords shape the feature. Favor designs whose behavior and limitations follow predictably from how they work. Complexity is justified by value; don't compromise the architecture for marginal improvements. Propose changing or dropping the feature instead.
-
 ## Shell
 
 Pass multiline or markdown content to a CLI through a temp file instead of an inline string, so shell quoting can't mangle it (e.g., `gh pr create --body-file`). Write that file in the temp directory, never in the working tree.
@@ -18,6 +14,8 @@ For long-running batch jobs and analyses, save results incrementally so you can 
 Prefer event-driven waiting over polling.
 
 ## Coding Quality
+
+Design features from the implementation up: let what a mechanism naturally affords shape the feature. Favor designs whose behavior and limitations follow predictably from how they work. Complexity is justified by value; don't compromise the architecture for marginal improvements. Propose changing or dropping the feature instead.
 
 ### Writing Code
 

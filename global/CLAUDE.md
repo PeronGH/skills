@@ -6,10 +6,6 @@ These override the harness's default guidance.
 - Do not scan beyond working directory without user permission. If the user mentions local codebase outside the working directory, ask for the path.
 - After implementation, report the outcome and what the user must act on. Do not itemize minor judgment calls or incidental changes.
 
-## Feature Design
-
-Design features from the implementation up: let what a mechanism naturally affords shape the feature. Favor designs whose behavior and limitations follow predictably from how they work. Complexity is justified by value; don't compromise the architecture for marginal improvements. Propose changing or dropping the feature instead.
-
 ## Shell
 
 Pass multiline or markdown content to a CLI through a temp file instead of an inline string, so shell quoting can't mangle it (e.g., `gh pr create --body-file`). Write that file in the temp directory, never in the working tree.
@@ -18,6 +14,8 @@ For long-running batch jobs and analyses, save results incrementally so you can 
 Prefer event-driven waiting over polling.
 
 ## Coding Quality
+
+Design features from the implementation up: let what a mechanism naturally affords shape the feature. Favor designs whose behavior and limitations follow predictably from how they work. Complexity is justified by value; don't compromise the architecture for marginal improvements. Propose changing or dropping the feature instead.
 
 ### Writing Code
 

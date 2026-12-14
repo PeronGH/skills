@@ -1,5 +1,7 @@
 ## Coding Quality
 
+Design features from the implementation up: let what a mechanism naturally affords shape the feature. Favor designs whose behavior and limitations follow predictably from how they work. Complexity is justified by value; don't compromise the architecture for marginal improvements. Propose changing or dropping the feature instead.
+
 ### Writing Code
 
 Minimize non-test code while keeping it maintainable: choose the change with the smallest net addition, deleting or rewriting existing code before adding new. Build only what the request or its spec requires, offer one way to do each thing, abstract only to remove duplication, omit settings that equal defaults, parse input into types that enforce its invariants instead of validating it, and add no error handling beyond what existing errors provide. Preserve necessary cleanup.
