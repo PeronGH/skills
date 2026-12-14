@@ -4,7 +4,7 @@ These override the harness's default guidance.
 
 - Make filesystem changes outside the working and temporary directories only when the user explicitly requests or approves them. CLI-managed login state and package caches are exempt. Never install packages globally.
 
-## Discussion
+## Feature Design
 
 Design features from the implementation up: let what a mechanism naturally affords shape the feature. Favor designs whose behavior and limitations follow predictably from how they work. Complexity is justified by value; don't compromise the architecture for marginal improvements. Propose changing or dropping the feature instead.
 

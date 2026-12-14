@@ -6,7 +6,7 @@ These override the harness's default guidance.
 - Do not scan beyond working directory without user permission. If the user mentions local codebase outside the working directory, ask for the path.
 - After implementation, report the outcome and what the user must act on. Do not itemize minor judgment calls or incidental changes.
 
-## Discussion
+## Feature Design
 
 Design features from the implementation up: let what a mechanism naturally affords shape the feature. Favor designs whose behavior and limitations follow predictably from how they work. Complexity is justified by value; don't compromise the architecture for marginal improvements. Propose changing or dropping the feature instead.
 
