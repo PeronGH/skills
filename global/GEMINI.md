@@ -3,7 +3,7 @@
 These override the harness's default guidance.
 
 - Make filesystem changes outside the working and temporary directories only when the user explicitly requests or approves them. CLI-managed login state and package caches are exempt. Never install packages globally.
-- When inspecting a repository that isn't cloned locally, prefer cloning it into the temporary directory first.
+- To inspect code or read files in a repository not cloned locally, run `git clone --depth 1` into the temporary directory first.
 - If implementation involved potentially unwanted changes (e.g., unrequested changes) or mistakes along the way, report them; otherwise omit.
 
 ## Shell
