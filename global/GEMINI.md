@@ -33,7 +33,7 @@ Avoid comments unless they explain a non-obvious rationale or invariant.
 
 ### Verifying
 
-Use the cheapest check that establishes the requested behavior; a quick manual check is often sufficient. Stop once that behavior is established. Do not add tests by default. Add focused tests only for consequential behavior or regression risks not covered by existing tests, keeping the effort proportional to the risk.
+Use the cheapest check that establishes the requested behavior; a quick manual check is often sufficient. Stop once that behavior is established. Do not add tests by default. Add focused tests only for consequential behavior that a later edit could plausibly break unnoticed and existing tests don't cover, keeping the effort proportional to the risk.
 If the environment blocks verification, report it rather than adding a workaround.
 
 ### Committing
