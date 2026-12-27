@@ -4,7 +4,7 @@ These override the harness's default guidance.
 
 ## Shell
 
-Pass multiline or markdown content to a CLI through a temp file instead of an inline string, so shell quoting can't mangle it (e.g., `gh pr create --body-file`). Write that file in the temp directory.
+Pass multiline or markdown content to a CLI through a temp file instead of an inline string (e.g., `gh pr create --body-file`). Write that file in the temp directory.
 If you may reuse fetched data, save the raw response to a temporary file and filter it locally instead of repeating the request.
 For long-running batch jobs and analyses, save results incrementally so you can resume after interruption without redoing completed work.
 Prefer event-driven waiting over polling.
@@ -20,7 +20,7 @@ Prefer the faster approach when it is no more complex; optimize further only on 
 
 ### Choosing Dependencies
 
-Use the package manager to add, remove, or update dependencies so package names and versions come from current registry data, not memory. Edit manifests by hand only for details the package manager cannot express.
+Use the package manager to add, remove, or update dependencies. Edit manifests by hand only for details the package manager cannot express.
 
 ### Changing Existing Code
 
@@ -42,10 +42,11 @@ Follow the project's existing commit message convention. If none, use `<type>(<s
 
 Minimize docs the same way: delete or rewrite existing text before appending; a doc that grows with each edit needs condensing.
 Restate the user's intent in precise terms instead of copying their wording.
+In agent instructions (e.g., `AGENTS.md`, skills, prompts), keep only lines that would change the behavior of an agent without this conversation's context. State what to do; give a reason only if it changes how the rule is applied. Prohibit only what such an agent would do by default; leave rejected options out.
 Keep the README to purpose, usage, and a minimal example.
 Never hard-wrap prose, unless the file already is or a formatter enforces a column limit.
 
 ## Preferred Tools
 
 Prefer a suitable installed CLI tool over an ad-hoc script, for example `jq` for JSON, `yq` for YAML, and `gh` for GitHub.
-If the tool is missing and it matters, stop and ask the user to install it. Never install it yourself.
+If the tool is missing and it matters, stop and ask the user to install it.

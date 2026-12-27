@@ -9,7 +9,7 @@ Prefer the faster approach when it is no more complex; optimize further only on 
 
 ### Choosing Dependencies
 
-Use the package manager to add, remove, or update dependencies so package names and versions come from current registry data, not memory. Edit manifests by hand only for details the package manager cannot express.
+Use the package manager to add, remove, or update dependencies. Edit manifests by hand only for details the package manager cannot express.
 
 ### Changing Existing Code
 
